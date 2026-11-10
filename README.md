@@ -126,7 +126,7 @@ Monitoring + Centralized Logs
 - DevSecOps, vulnerability management, and observability
 
 
-## ✍️ Latest Blog Posts
+##  Latest Blog Posts
 
 <table>
   <tr>
