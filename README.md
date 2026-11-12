@@ -74,7 +74,7 @@ I enjoy automating repetitive tasks, managing infrastructure as code, building C
 | Monitoring & Logging | Cloud Monitoring, Cloud Logging, Cloud Audit Logs |
 | Databases | Cloud SQL, Firestore |
 | Data & Messaging | BigQuery, Pub/Sub |
-| Infrastructure | Terraform, Google Cloud CLI (`gcloud`) |
+| Infrastructure | Terraform, Google Cloud CLI |
 
 
 
