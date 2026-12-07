@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/DevOps-Automation-2563EB?style=for-the-badge&logo=githubactions&logoColor=white" alt="DevOps"/>
-  <img src="https://img.shields.io/badge/Cloud-GCP-0F766E?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Cloud"/>
+  <img src="https://img.shields.io/badge/Cloud-GCP/AWS-0F766E?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Cloud"/>
   <img src="https://img.shields.io/badge/Security-DevSecOps-B91C1C?style=for-the-badge&logo=shield&logoColor=white" alt="DevSecOps"/>
 </p>
 
